@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>商品資訊</h1>
+    <fieldset>
+        <legend>商品選擇</legend>
+    <p>選擇商品：</p>
+    <p>
+    <input type="checkbox" name="product" id="headphones" value="headphones">
+    <label for="headphones">無線藍芽耳機 - $1,990</label>
+    <select name="headphones" id="headphones">
+        <option value="color">選擇顏色</option>
+        <option value="color">黑色</option>
+        <option value="color">白色</option>
+        <option value="color">藍色</option>
+    </select>
+    <label for="value1">數量：</label>
+    <input type="text" id="value1" size="1">
+    <p>
+        <input type="checkbox" name="product"
+        id="USB-C" value="USB-C">
+        <label for="USB-C">USB-C充電線 - $299</label>
+        <label for="value2">數量：</label>
+        <input type="text" id="value2" size="1">
+    </p>
+    <p>
+        <input type="checkbox" name="product" id="powerbank" value="powerbank">
+        <label for="powerbank">行動電源 - $899</label>
+        <label for="value3">數量：</label>
+        <input type="text" id="value3" size="1">
+    </p>
+    <p>
+        <input type="checkbox" name="product" id="phoneholder" value="phoneholder">
+        <label for="phoneholder">手機支架 - $199</label>
+        <label for="value4">數量：</label>
+        <input type="text" id="value4" size="1">
+    </p>
+    </fieldset>
+    </p>
+    <fieldset>
+        <legend>收件人資訊</legend>
+        <label for="name">收件人姓名：</label>
+        <input type="text" id="name" placeholder="請輸入姓名">
+        <p>
+            <label for="number">收件人電話：</label>
+            <input type="text" id="number" placeholder="09xx-xxx-xxx">
+        </p>
+        <p>
+            <label for="mail">電子郵件：</label>
+            <input type="text" id="mail">
+        </p>
+        <p>
+            <label for="address">收件地址：</label>
+        </p>
+        <p>
+        <textarea name="address" id="address" placeholder="請輸入完整地址" rows="3" cols="80"></textarea>
+        </p>
+    </fieldset>
+    <fieldset>
+            <legend>配送選項</legend>
+            <p>配送方式：</p>
+            <p>
+                <input type="radio" name="delivery" value="option1" id="option1">
+                <label for="option1">標準配送 (3-5個工作天) - 免費</label>
+            </p>
+            <p>
+                <input type="radio" name="delivery" value="option2" id="option2">
+                <label for="option2">快速配送 (1-2個工作天) - $100</label>
+            </p>
+            <p>
+                <input type="radio" name="delivery" value="option3" id="option3">
+                <label for="option3">隔夜配送 (次日到達) - $200</label>
+            </p>
+            <p>
+                <label for="times">希望配送時間：</label>
+                <select name="delivery" id="times">
+                    <option value="">不指定</option>
+                    <option value="time1">早上</option>
+                    <option value="time2">中午</option>
+                    <option value="time3">晚上</option>
+                </select>
+            </p>
+    </fieldset>
+</body>
+</html>
